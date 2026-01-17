@@ -1,0 +1,5 @@
+# Ignore all pkl by default
+*.pkl
+
+# BUT allow model files (LFS)
+!Model/*.pkl
